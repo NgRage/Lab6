@@ -1,0 +1,14 @@
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.AssemblyInfoInputs.cache
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.AssemblyInfo.cs
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.csproj.CoreCompileInputs.cache
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\bin\Debug\net8.0\Lab6_Task1.exe
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\bin\Debug\net8.0\Lab6_Task1.deps.json
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\bin\Debug\net8.0\Lab6_Task1.runtimeconfig.json
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\bin\Debug\net8.0\Lab6_Task1.dll
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\bin\Debug\net8.0\Lab6_Task1.pdb
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.dll
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\refint\Lab6_Task1.dll
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.pdb
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\Lab6_Task1.genruntimeconfig.cache
+C:\Users\Rage\Desktop\ЯП\lab 6\Lab6\Lab6_Task1\Lab6_Task1\obj\Debug\net8.0\ref\Lab6_Task1.dll
