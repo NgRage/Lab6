@@ -73,8 +73,9 @@ double (неявная) – результатом является коорди
 8. Перегрузить бинарные операции
 
 ### Тестирование
-<img width="367" height="352" alt="Lab6_Task2-3_SC1" src="https://github.com/user-attachments/assets/e5542fc4-3357-42df-be86-0158f0190cdc" />
-<img width="479" height="224" alt="Lab6_Task2-3_SC2" src="https://github.com/user-attachments/assets/050747fd-7c01-47e7-975b-2e0192b199ad" />
+<img width="347" height="257" alt="Lab6_Task2-3_SC1" src="https://github.com/user-attachments/assets/a58af425-f2bf-455a-85bd-e6e8712e209f" />
+<img width="382" height="226" alt="Lab6_Task2-3_SC2" src="https://github.com/user-attachments/assets/d6d9e9c1-dd24-4767-b911-16c790e5e09c" />
+
 
 
 
